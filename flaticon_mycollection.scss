@@ -1,0 +1,369 @@
+$flaticon_mycollection-font: "flaticon_mycollection";
+
+@font-face {
+    font-family: $flaticon_mycollection-font;
+    src: url("./flaticon_mycollection.woff2?34360031977ee7dcfa38cf96de6bd455") format("woff2"),
+url("./flaticon_mycollection.woff?34360031977ee7dcfa38cf96de6bd455") format("woff"),
+url("./flaticon_mycollection.eot?34360031977ee7dcfa38cf96de6bd455#iefix") format("embedded-opentype"),
+url("./flaticon_mycollection.ttf?34360031977ee7dcfa38cf96de6bd455") format("truetype"),
+url("./flaticon_mycollection.svg?34360031977ee7dcfa38cf96de6bd455#flaticon_mycollection") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_mycollection !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon_mycollection-map: (
+    "menu": "\f101",
+    "menu-1": "\f102",
+    "menu-2": "\f103",
+    "close": "\f104",
+    "close-1": "\f105",
+    "mail": "\f106",
+    "app": "\f107",
+    "search": "\f108",
+    "telephone": "\f109",
+    "left-arrow": "\f10a",
+    "right-quotation-mark": "\f10b",
+    "arrow-down-sign-to-navigate": "\f10c",
+    "remote-control-fast-forward-button": "\f10d",
+    "microphone": "\f10e",
+    "place": "\f10f",
+    "arrow": "\f110",
+    "arrows": "\f111",
+    "play-button": "\f112",
+    "right-arrow": "\f113",
+    "checked": "\f114",
+    "placeholder": "\f115",
+    "star": "\f116",
+    "instagram": "\f117",
+    "twitter": "\f118",
+    "facebook": "\f119",
+    "facebook-1": "\f11a",
+    "whatsapp": "\f11b",
+    "whatsapp-1": "\f11c",
+    "tik-tok": "\f11d",
+    "facebook-2": "\f11e",
+    "linkedin": "\f11f",
+    "linkedin-1": "\f120",
+    "viber": "\f121",
+    "snapchat": "\f122",
+    "snapchat-1": "\f123",
+    "gardening": "\f124",
+    "quality": "\f125",
+    "planting": "\f126",
+    "vegetable": "\f127",
+    "drone": "\f128",
+    "tractor": "\f129",
+    "plant": "\f12a",
+    "vegetable-1": "\f12b",
+    "milk": "\f12c",
+    "farmland": "\f12d",
+    "commodity": "\f12e",
+    "customer": "\f12f",
+    "farmer": "\f130",
+    "healthy-food": "\f131",
+    "share": "\f132",
+    "send": "\f133",
+    "write": "\f134",
+    "maps-and-flags": "\f135",
+    "placeholder-1": "\f136",
+    "email": "\f137",
+    "phone-call": "\f138",
+    "open": "\f139",
+    "location": "\f13a",
+    "shopping-cart": "\f13b",
+    "shopping-bag": "\f13c",
+    "shopping-bag-1": "\f13d",
+    "shopping-cart-1": "\f13e",
+    "farmer-1": "\f13f",
+    "wheat": "\f140",
+    "check-mark": "\f141",
+    "check": "\f142",
+    "arrow-up": "\f143",
+    "swirly-scribbled-arrow": "\f144",
+    "farm": "\f145",
+    "minus": "\f146",
+    "plus": "\f147",
+    "customer-service": "\f148",
+    "laptop": "\f149",
+    "farmer-2": "\f14a",
+    "license": "\f14b",
+    "delivery-car": "\f14c",
+    "leaf": "\f14d",
+    "leaf-1": "\f14e",
+    "sprout": "\f14f",
+    "user": "\f150",
+    "comment": "\f151",
+    "bubble-chat": "\f152",
+    "next": "\f153",
+    "left-chevron": "\f154",
+    "chevron": "\f155",
+    "search-1": "\f156",
+);
+
+.flaticon-menu:before {
+    content: map-get($flaticon_mycollection-map, "menu");
+}
+.flaticon-menu-1:before {
+    content: map-get($flaticon_mycollection-map, "menu-1");
+}
+.flaticon-menu-2:before {
+    content: map-get($flaticon_mycollection-map, "menu-2");
+}
+.flaticon-close:before {
+    content: map-get($flaticon_mycollection-map, "close");
+}
+.flaticon-close-1:before {
+    content: map-get($flaticon_mycollection-map, "close-1");
+}
+.flaticon-mail:before {
+    content: map-get($flaticon_mycollection-map, "mail");
+}
+.flaticon-app:before {
+    content: map-get($flaticon_mycollection-map, "app");
+}
+.flaticon-search:before {
+    content: map-get($flaticon_mycollection-map, "search");
+}
+.flaticon-telephone:before {
+    content: map-get($flaticon_mycollection-map, "telephone");
+}
+.flaticon-left-arrow:before {
+    content: map-get($flaticon_mycollection-map, "left-arrow");
+}
+.flaticon-right-quotation-mark:before {
+    content: map-get($flaticon_mycollection-map, "right-quotation-mark");
+}
+.flaticon-arrow-down-sign-to-navigate:before {
+    content: map-get($flaticon_mycollection-map, "arrow-down-sign-to-navigate");
+}
+.flaticon-remote-control-fast-forward-button:before {
+    content: map-get($flaticon_mycollection-map, "remote-control-fast-forward-button");
+}
+.flaticon-microphone:before {
+    content: map-get($flaticon_mycollection-map, "microphone");
+}
+.flaticon-place:before {
+    content: map-get($flaticon_mycollection-map, "place");
+}
+.flaticon-arrow:before {
+    content: map-get($flaticon_mycollection-map, "arrow");
+}
+.flaticon-arrows:before {
+    content: map-get($flaticon_mycollection-map, "arrows");
+}
+.flaticon-play-button:before {
+    content: map-get($flaticon_mycollection-map, "play-button");
+}
+.flaticon-right-arrow:before {
+    content: map-get($flaticon_mycollection-map, "right-arrow");
+}
+.flaticon-checked:before {
+    content: map-get($flaticon_mycollection-map, "checked");
+}
+.flaticon-placeholder:before {
+    content: map-get($flaticon_mycollection-map, "placeholder");
+}
+.flaticon-star:before {
+    content: map-get($flaticon_mycollection-map, "star");
+}
+.flaticon-instagram:before {
+    content: map-get($flaticon_mycollection-map, "instagram");
+}
+.flaticon-twitter:before {
+    content: map-get($flaticon_mycollection-map, "twitter");
+}
+.flaticon-facebook:before {
+    content: map-get($flaticon_mycollection-map, "facebook");
+}
+.flaticon-facebook-1:before {
+    content: map-get($flaticon_mycollection-map, "facebook-1");
+}
+.flaticon-whatsapp:before {
+    content: map-get($flaticon_mycollection-map, "whatsapp");
+}
+.flaticon-whatsapp-1:before {
+    content: map-get($flaticon_mycollection-map, "whatsapp-1");
+}
+.flaticon-tik-tok:before {
+    content: map-get($flaticon_mycollection-map, "tik-tok");
+}
+.flaticon-facebook-2:before {
+    content: map-get($flaticon_mycollection-map, "facebook-2");
+}
+.flaticon-linkedin:before {
+    content: map-get($flaticon_mycollection-map, "linkedin");
+}
+.flaticon-linkedin-1:before {
+    content: map-get($flaticon_mycollection-map, "linkedin-1");
+}
+.flaticon-viber:before {
+    content: map-get($flaticon_mycollection-map, "viber");
+}
+.flaticon-snapchat:before {
+    content: map-get($flaticon_mycollection-map, "snapchat");
+}
+.flaticon-snapchat-1:before {
+    content: map-get($flaticon_mycollection-map, "snapchat-1");
+}
+.flaticon-gardening:before {
+    content: map-get($flaticon_mycollection-map, "gardening");
+}
+.flaticon-quality:before {
+    content: map-get($flaticon_mycollection-map, "quality");
+}
+.flaticon-planting:before {
+    content: map-get($flaticon_mycollection-map, "planting");
+}
+.flaticon-vegetable:before {
+    content: map-get($flaticon_mycollection-map, "vegetable");
+}
+.flaticon-drone:before {
+    content: map-get($flaticon_mycollection-map, "drone");
+}
+.flaticon-tractor:before {
+    content: map-get($flaticon_mycollection-map, "tractor");
+}
+.flaticon-plant:before {
+    content: map-get($flaticon_mycollection-map, "plant");
+}
+.flaticon-vegetable-1:before {
+    content: map-get($flaticon_mycollection-map, "vegetable-1");
+}
+.flaticon-milk:before {
+    content: map-get($flaticon_mycollection-map, "milk");
+}
+.flaticon-farmland:before {
+    content: map-get($flaticon_mycollection-map, "farmland");
+}
+.flaticon-commodity:before {
+    content: map-get($flaticon_mycollection-map, "commodity");
+}
+.flaticon-customer:before {
+    content: map-get($flaticon_mycollection-map, "customer");
+}
+.flaticon-farmer:before {
+    content: map-get($flaticon_mycollection-map, "farmer");
+}
+.flaticon-healthy-food:before {
+    content: map-get($flaticon_mycollection-map, "healthy-food");
+}
+.flaticon-share:before {
+    content: map-get($flaticon_mycollection-map, "share");
+}
+.flaticon-send:before {
+    content: map-get($flaticon_mycollection-map, "send");
+}
+.flaticon-write:before {
+    content: map-get($flaticon_mycollection-map, "write");
+}
+.flaticon-maps-and-flags:before {
+    content: map-get($flaticon_mycollection-map, "maps-and-flags");
+}
+.flaticon-placeholder-1:before {
+    content: map-get($flaticon_mycollection-map, "placeholder-1");
+}
+.flaticon-email:before {
+    content: map-get($flaticon_mycollection-map, "email");
+}
+.flaticon-phone-call:before {
+    content: map-get($flaticon_mycollection-map, "phone-call");
+}
+.flaticon-open:before {
+    content: map-get($flaticon_mycollection-map, "open");
+}
+.flaticon-location:before {
+    content: map-get($flaticon_mycollection-map, "location");
+}
+.flaticon-shopping-cart:before {
+    content: map-get($flaticon_mycollection-map, "shopping-cart");
+}
+.flaticon-shopping-bag:before {
+    content: map-get($flaticon_mycollection-map, "shopping-bag");
+}
+.flaticon-shopping-bag-1:before {
+    content: map-get($flaticon_mycollection-map, "shopping-bag-1");
+}
+.flaticon-shopping-cart-1:before {
+    content: map-get($flaticon_mycollection-map, "shopping-cart-1");
+}
+.flaticon-farmer-1:before {
+    content: map-get($flaticon_mycollection-map, "farmer-1");
+}
+.flaticon-wheat:before {
+    content: map-get($flaticon_mycollection-map, "wheat");
+}
+.flaticon-check-mark:before {
+    content: map-get($flaticon_mycollection-map, "check-mark");
+}
+.flaticon-check:before {
+    content: map-get($flaticon_mycollection-map, "check");
+}
+.flaticon-arrow-up:before {
+    content: map-get($flaticon_mycollection-map, "arrow-up");
+}
+.flaticon-swirly-scribbled-arrow:before {
+    content: map-get($flaticon_mycollection-map, "swirly-scribbled-arrow");
+}
+.flaticon-farm:before {
+    content: map-get($flaticon_mycollection-map, "farm");
+}
+.flaticon-minus:before {
+    content: map-get($flaticon_mycollection-map, "minus");
+}
+.flaticon-plus:before {
+    content: map-get($flaticon_mycollection-map, "plus");
+}
+.flaticon-customer-service:before {
+    content: map-get($flaticon_mycollection-map, "customer-service");
+}
+.flaticon-laptop:before {
+    content: map-get($flaticon_mycollection-map, "laptop");
+}
+.flaticon-farmer-2:before {
+    content: map-get($flaticon_mycollection-map, "farmer-2");
+}
+.flaticon-license:before {
+    content: map-get($flaticon_mycollection-map, "license");
+}
+.flaticon-delivery-car:before {
+    content: map-get($flaticon_mycollection-map, "delivery-car");
+}
+.flaticon-leaf:before {
+    content: map-get($flaticon_mycollection-map, "leaf");
+}
+.flaticon-leaf-1:before {
+    content: map-get($flaticon_mycollection-map, "leaf-1");
+}
+.flaticon-sprout:before {
+    content: map-get($flaticon_mycollection-map, "sprout");
+}
+.flaticon-user:before {
+    content: map-get($flaticon_mycollection-map, "user");
+}
+.flaticon-comment:before {
+    content: map-get($flaticon_mycollection-map, "comment");
+}
+.flaticon-bubble-chat:before {
+    content: map-get($flaticon_mycollection-map, "bubble-chat");
+}
+.flaticon-next:before {
+    content: map-get($flaticon_mycollection-map, "next");
+}
+.flaticon-left-chevron:before {
+    content: map-get($flaticon_mycollection-map, "left-chevron");
+}
+.flaticon-chevron:before {
+    content: map-get($flaticon_mycollection-map, "chevron");
+}
+.flaticon-search-1:before {
+    content: map-get($flaticon_mycollection-map, "search-1");
+}
